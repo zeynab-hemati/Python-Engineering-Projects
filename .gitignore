@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+01-secure-password-manager/vault.json
+01-secure-password-manager/vault.tmp
+05-task-management-api/tasks.db
+07-personal-finance-tracker/finance.db
